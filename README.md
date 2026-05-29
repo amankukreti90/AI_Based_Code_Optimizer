@@ -1,4 +1,4 @@
-# Smart Static Code Analyzer
+# AI- Based Code Optimizer
 
 A simple **C-like language** static analyzer implemented in Python + Flask.
 
