@@ -1,4 +1,4 @@
-# Smart Static Code Analyzer: Project Overview
+# AI-Based Code Optimizer: Project Overview
 
 Welcome to the **Smart Static Code Analyzer**! This document explains in simple terms how the project works, its overall flow, and the various features under the hood.
 
