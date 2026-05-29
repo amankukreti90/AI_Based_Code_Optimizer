@@ -1,5 +1,5 @@
 ================================================================================
-         SMART STATIC CODE ANALYZER — COMPLETE PROJECT DOCUMENTATION
+         AI-Based Code Optimizer
 ================================================================================
          Project: Smart Static Code Analyzer and Error Eliminator
          Language: C-Like Language Subset
